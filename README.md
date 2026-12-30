@@ -14,5 +14,4 @@
 
 - 📓 Currently mainly engaged in Android development
 
-![Github奖杯🏆start](https://github-profile-trophy.vercel.app/?username=Cjiio&theme=onedark)
 ![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Cjiio&count_private=true&layout=compact&theme=onedark)
